@@ -154,6 +154,17 @@ article {
   flex-direction: column;
   gap: 18px;
 }
+.title img {
+  transform: rotate(-10deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .title img {
+    transition: transform 180ms ease;
+  }
+  article:is(:hover, :focus-within) .title img {
+    transform: rotate(-5deg) translateY(-3px);
+  }
+}
 .title {
   gap: 16px;
 }
