@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mando original de Retro-Haven</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        background: #101c33;
+        color: white;
+        font: 16px system-ui;
+        text-align: center;
+      }
+      main {
+        padding: 20px;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      .project-card {
+        border: 0;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        width: 100%;
+        height: 180px;
+        background: linear-gradient(120deg, #182a45, #34476a);
+      }
+      p {
+        color: #ceddf2;
+      }
+
+      .banner-retro {
+        overflow: hidden;
+      }
+
+      .retro-controller {
+        position: relative;
+        width: 130px;
+        height: 58px;
+        margin-left: 5px;
+        border: 3px solid #ff8eae;
+        border-radius: 10px;
+        background: #f1f4ff;
+        box-shadow:
+          0 4px 0 #bd5f91,
+          0 7px 12px rgb(0 0 0 / 20%);
+        transform: rotate(-10deg);
+        transition: transform 180ms ease;
+      }
+
+      .project-card:is(:hover, :focus-visible, :active) .retro-controller {
+        transform: rotate(-5deg) translateY(-3px);
+      }
+
+      .controller-screen {
+        position: absolute;
+        inset: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 7px;
+        padding: 7px;
+        border: 2px solid #65a5ff;
+        border-radius: 5px;
+        background: linear-gradient(145deg, #243d65, #14243e);
+      }
+
+      .controller-plus {
+        position: relative;
+        flex: 0 0 20px;
+        width: 20px;
+        height: 7px;
+        border-radius: 2px;
+        background: #4ed7c8;
+      }
+
+      .controller-plus::after {
+        position: absolute;
+        top: -7px;
+        left: 7px;
+        width: 7px;
+        height: 21px;
+        border-radius: 2px;
+        background: #4ed7c8;
+        content: "";
+      }
+
+      .controller-display {
+        display: flex;
+        width: 28px;
+        height: 19px;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        border: 2px solid #101b30;
+        border-radius: 3px;
+        background: #101b30;
+      }
+
+      .controller-display i {
+        width: 6px;
+        height: 6px;
+        border-radius: 1px;
+        background: #75b5ff;
+      }
+
+      .controller-display i + i {
+        background: #ff8eae;
+      }
+
+      .controller-buttons {
+        position: relative;
+        display: block;
+        flex: 0 0 24px;
+        width: 24px;
+        height: 24px;
+      }
+
+      .controller-buttons i {
+        position: absolute;
+        top: 0;
+        left: 9px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #ff668b;
+      }
+
+      .controller-buttons i + i {
+        top: 12px;
+        left: 14px;
+        background: #ffc56e;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .retro-controller {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Retro-Haven</h1>
+      <div
+        class="project-card banner-retro"
+        role="img"
+        aria-label="Mando original de Retro-Haven"
+      >
+        <div class="retro-controller">
+          <div class="controller-screen">
+            <span class="controller-plus"></span>
+            <span class="controller-display">
+              <i></i>
+              <i></i>
+            </span>
+            <span class="controller-buttons">
+              <i></i>
+              <i></i>
+            </span>
+          </div>
+        </div>
+      </div>
+      <p>Pasa el ratón por el mando para ver cómo se inclina.</p>
+    </main>
+  </body>
+</html>
