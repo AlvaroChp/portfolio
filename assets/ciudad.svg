@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 144" shape-rendering="crispEdges"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101c33"/><stop offset=".73" stop-color="#365aa1"/><stop offset="1" stop-color="#eb9795"/></linearGradient><linearGradient id="fade"><stop stop-color="#101c33"/><stop offset=".45" stop-color="#101c33" stop-opacity="0"/></linearGradient></defs><path fill="url(#sky)" d="M0 0h216v113H0z"/>
-<path fill="#ffffff" d="M10 52h1v1h-1z"/>
-<path fill="#86aae3" d="M154 7h1v1h-1z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 144" shape-rendering="crispEdges"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101c33"/><stop offset=".73" stop-color="#365aa1"/><stop offset="1" stop-color="#eb9795"/></linearGradient><linearGradient id="fade"><stop stop-color="#101c33"/><stop offset=".45" stop-color="#101c33" stop-opacity="0"/></linearGradient></defs><style>@media (prefers-reduced-motion:no-preference){.twinkle{animation:twinkle 7s ease-in-out infinite}.reflection{animation:ripple 9s ease-in-out infinite}@keyframes twinkle{50%{opacity:.55}}@keyframes ripple{50%{transform:translateX(1px)}}}</style><path fill="url(#sky)" d="M0 0h216v113H0z"/>
+<path fill="#ffffff" class="twinkle" d="M10 52h1v1h-1z"/>
+<path fill="#86aae3" class="twinkle" d="M154 7h1v1h-1z"/>
 <path fill="#94caff" d="M153 7h3v1h-3z"/>
 <path fill="#94caff" d="M154 6h1v3h-1z"/>
 <path fill="#5874a2" d="M131 46h1v1h-1z"/>
@@ -567,7 +567,7 @@
 <path fill="#244476" d="M208 117h9v1h-9z"/>
 <path fill="#244476" d="M18 125h2v1h-2z"/>
 <path fill="#244476" d="M215 126h9v1h-9z"/>
-<path fill="#e8ac87" d="M145 114h7v1h-7z"/>
+<g class="reflection"><path fill="#e8ac87" d="M145 114h7v1h-7z"/>
 <path fill="#e8ac87" d="M136 116h6v1h-6z"/>
 <path fill="#e8ac87" d="M139 118h11v1h-11z"/>
 <path fill="#e8ac87" d="M144 120h11v1h-11z"/>
@@ -580,4 +580,4 @@
 <path fill="#946973" d="M146 134h8v1h-8z"/>
 <path fill="#946973" d="M137 136h7v1h-7z"/>
 <path fill="#946973" d="M143 138h10v1h-10z"/>
-<path fill="url(#fade)" d="M0 0h216v144H0z"/></svg>
+</g><path fill="url(#fade)" d="M0 0h216v144H0z"/></svg>

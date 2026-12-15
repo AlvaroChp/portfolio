@@ -1,25 +1,44 @@
-# Portfolio de Álvaro
+﻿# Portfolio de Álvaro Chillarón Prats
 
-## Descripción
+Portfolio personal de desarrollo web full stack, realizado como parte del proyecto intermodular de Desarrollo de Aplicaciones Web (DAW). El sitio reúne proyectos de gestión, juegos para navegador y generación procedural.
 
-Este repositorio contiene mi portfolio personal, realizado como parte del proyecto intermodular de DAW.
+[Ver el portfolio en GitHub Pages](https://alvarochp.github.io/portfolio/)
 
-Actualmente es una versión inicial que se irá ampliando con nuevos contenidos y proyectos.
+## Proyectos
 
-## Portfolio
+| Proyecto                     | Qué muestra                                                                               |
+| ---------------------------- | ----------------------------------------------------------------------------------------- |
+| RealBlack Tattoo             | Aplicación full stack para un estudio de tatuajes, con Angular, Spring Boot y PostgreSQL. |
+| AETHERION                    | RPG para navegador con un motor de combate por turnos en Java 21 y Spring Boot.           |
+| Atlas de Uralia              | Generación procedural y búsqueda de rutas en mapas dibujados con JavaScript y Canvas.     |
+| Gestor de proyectos y tareas | API REST con Spring Boot para gestionar proyectos y tareas.                               |
+| Retro-Haven                  | Guía responsive de consolas retro en HTML, CSS y JavaScript.                              |
 
-El portfolio está publicado mediante GitHub Pages:
+## Tecnología y estructura
 
-https://alvarochp.github.io/portfolio/
+El portfolio utiliza HTML semántico, CSS y JavaScript nativo. No requiere dependencias para ejecutarse ni un paso de compilación.
 
-## Despliegue
+- `index.html` contiene la página principal en castellano y sus traducciones.
+- `css/styles.css` define el diseño y los ajustes responsive.
+- `language.js` cambia el idioma y recuerda la preferencia en el navegador.
+- `assets/` contiene la ciudad en pixel art, los iconos, las capturas y la imagen para compartir.
+- `favicon/` contiene los iconos del sitio.
+- `docs/` conserva la documentación del flujo de trabajo y la página del mando retro.
+- `.github/workflows/` contiene la integración continua y el despliegue.
 
-El despliegue se realiza automáticamente mediante GitHub Actions.
+Las tarjetas destacadas combinan texto y captura en pantallas amplias y se apilan en pantallas estrechas. La página incluye foco visible, textos alternativos, controles nativos para los detalles técnicos y animaciones que respetan la preferencia de movimiento reducido. La versión en castellano funciona con JavaScript deshabilitado.
 
-El workflow se encuentra en:
+## Ejecutar en local
 
-`.github/workflows/static.yml`
+Desde la raíz del repositorio, ejecuta `python -m http.server 8000` y abre [el sitio local](http://localhost:8000/). También puedes abrir `index.html` directamente para consultar el contenido.
 
-Cuando se hace un `push` en la rama `main`, GitHub Actions ejecuta el workflow y publica el contenido del repositorio en GitHub Pages.
+## Integración continua y despliegue
 
-También se ha realizado una prueba provocando un error en el workflow y otra modificando el nombre de `index.html`, para comprobar la diferencia entre un error del proceso de despliegue y un error en el contenido publicado.
+El workflow `.github/workflows/ci.yml` se ejecuta en los pull requests y en los pushes a `main`.
+
+- **html-validate 9** valida los archivos HTML según `.htmlvalidate.json`.
+- **Prettier 3** comprueba el formato de los archivos HTML, CSS, JSON y Markdown.
+- **Lychee** comprueba los enlaces de los documentos HTML.
+- **Lighthouse CI** audita el sitio con los umbrales de `lighthouserc.json`. Accesibilidad, buenas prácticas y SEO requieren 95 puntos. Rendimiento genera un aviso por debajo de 85.
+
+El workflow `.github/workflows/static.yml` publica el repositorio en GitHub Pages al recibir un push en `main` y admite ejecución manual.

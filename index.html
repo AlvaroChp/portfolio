@@ -5,70 +5,315 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Álvaro Chillarón Prats, desarrollador web full stack. Proyectos de gestión, comercio local y videojuegos con Java, Spring Boot, Angular y PostgreSQL."
+      content="Portfolio de Álvaro Chillarón Prats. Aplicaciones full stack, APIs REST, un motor de combate por turnos y mapas procedurales."
     />
     <meta name="theme-color" content="#101c33" />
+    <link rel="canonical" href="https://alvarochp.github.io/portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://alvarochp.github.io/portfolio/" />
+    <meta
+      property="og:title"
+      content="Álvaro Chillarón Prats | Desarrollador web full stack"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio de Álvaro Chillarón Prats. Aplicaciones full stack, APIs REST, un motor de combate por turnos y mapas procedurales."
+    />
+    <meta
+      property="og:image"
+      content="https://alvarochp.github.io/portfolio/assets/social.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Álvaro Chillarón Prats, desarrollador web full stack, junto a una ciudad nocturna en pixel art."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script src="language.js" defer></script>
     <title>Álvaro Chillarón Prats | Desarrollador web full stack</title>
     <link rel="icon" href="./favicon/favicon.ico" type="image/x-icon" />
     <link rel="icon" href="./favicon/P2.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./css/styles.css?v=bbf00be6" />
+    <link rel="stylesheet" href="./css/styles.css?v=2" />
   </head>
 
   <body>
     <header id="inicio">
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" data-en-label="Main">
         <a class="brand" href="#inicio"
           ><img src="favicon/P2.svg" width="36" height="36" alt="" />Álvaro
           Chillarón Prats</a
         >
         <div>
-          <a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a
-          ><a href="#contacto">Contacto</a>
+          <a href="#proyectos" data-en="Projects">Proyectos</a
+          ><a href="#sobre-mi" data-en="About me">Sobre mí</a
+          ><a href="#contacto" data-en="Contact">Contacto</a>
+          <button
+            type="button"
+            class="language"
+            hidden
+            aria-label="Cambiar a inglés"
+          >
+            EN
+          </button>
         </div>
       </nav>
       <div class="intro">
-        <p class="label">Desarrollador web full stack</p>
+        <p class="label" data-en="Full-stack web developer">
+          Desarrollador web full stack
+        </p>
         <h1>Álvaro<br />Chillarón Prats</h1>
-        <p class="summary">
-          Me especializo en Java, Spring Boot y Angular y tengo experiencia en
-          el desarrollo de aplicaciones full stack, APIs REST y bases de datos
-          relacionales.
+        <p
+          class="summary"
+          data-en="I build web applications with Java, Spring Boot and Angular. I’m particularly interested in backend development, REST API design and solving complex problems, from business management systems to combat engines and procedural level generation."
+        >
+          Desarrollo aplicaciones web con Java, Spring Boot y Angular. Me
+          interesa especialmente el backend, el diseño de APIs REST y la
+          resolución de problemas complejos, desde sistemas de gestión
+          empresarial hasta motores de combate y generación procedural de
+          escenarios.
         </p>
         <div class="actions">
-          <a href="#proyectos"
+          <a href="#proyectos" data-en="View projects"
             >Ver proyectos <span aria-hidden="true">↓</span></a
-          ><a href="mailto:alvarochp@gmail.com">Contactar</a>
+          ><a href="mailto:alvarochp@gmail.com" data-en="Get in touch"
+            >Contactar</a
+          >
         </div>
       </div>
     </header>
     <main>
       <section id="proyectos">
-        <h2>Proyectos</h2>
+        <h2 data-en="Projects">Proyectos</h2>
+        <h3 data-en="Featured projects">Proyectos destacados</h3>
+        <div class="featured">
+          <article>
+            <div class="title">
+              <img src="assets/realblack.svg" alt="" width="50" height="50" />
+              <div>
+                <p class="label">Full stack</p>
+                <h4>RealBlack Tattoo</h4>
+              </div>
+            </div>
+            <p
+              data-en="A tattoo studio website where clients can browse work by artist and request appointments."
+            >
+              Web de un estudio de tatuajes donde los clientes pueden explorar
+              trabajos por artista y solicitar cita.
+            </p>
+            <ul>
+              <li>Angular</li>
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+              <li>JWT</li>
+              <li>Brevo</li>
+            </ul>
+            <details>
+              <summary data-en="Technical details">Detalles técnicos</summary>
+              <p
+                data-en="Angular and Spring Boot handle appointments, users and permissions. The API authenticates with JWT and enforces role-based access. It uses PostgreSQL on Supabase, Brevo for email and Render for deployment."
+              >
+                Angular y Spring Boot para gestionar citas, usuarios y permisos.
+                La API autentica con JWT y aplica autorización por roles. Usa
+                PostgreSQL en Supabase, Brevo para el correo y Render para el
+                despliegue.
+              </p>
+            </details>
+            <div class="links">
+              <a
+                href="https://realblack-tattoo.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver web · RealBlack Tattoo"
+                data-en-label="Visit site · RealBlack Tattoo"
+                data-en="Visit site"
+                >Ver web <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/AlvaroChp/realblack"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Código en GitHub · RealBlack Tattoo"
+                data-en-label="Code on GitHub · RealBlack Tattoo"
+                data-en="Code on GitHub"
+                >Código en GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <img
+              class="project-preview"
+              src="assets/realblack-preview.webp"
+              width="1280"
+              height="832"
+              loading="lazy"
+              alt="Panel de administración de RealBlack Tattoo en una sesión de demostración, con accesos a solicitudes, citas, artistas y portfolio."
+              data-en-alt="RealBlack Tattoo admin dashboard in a demo session, with links to requests, appointments, artists and the portfolio."
+            />
+          </article>
+          <article>
+            <div class="title">
+              <img src="assets/aetherion.svg" alt="" width="50" height="50" />
+              <div>
+                <p class="label" data-en="Browser game">Juego web</p>
+                <h4>AETHERION</h4>
+              </div>
+            </div>
+            <p
+              data-en="A turn-based RPG. Lead three heroes through the campaign or play as the dragon Azrath in Devorador de Reyes."
+            >
+              Juego de rol por turnos. Dirige a tres héroes en la campaña o
+              juega como el dragón Azrath en Devorador de Reyes.
+            </p>
+            <ul>
+              <li>Java 21</li>
+              <li>Spring Boot</li>
+              <li>JavaScript</li>
+              <li>JUnit</li>
+            </ul>
+            <details>
+              <summary data-en="Technical details">Detalles técnicos</summary>
+              <p
+                data-en="The server runs the combat engine with Java 21 and Spring Boot. Opponents act according to rules and probabilities. The game manages attributes, abilities, inventory, equipment, a shop and loot. JUnit tests cover combat rules."
+              >
+                El servidor ejecuta el motor de combate con Java 21 y Spring
+                Boot. Los rivales actúan según reglas y probabilidades. El juego
+                gestiona atributos, habilidades, inventario, equipo, tienda y
+                botín. Las pruebas con JUnit cubren reglas del combate.
+              </p>
+            </details>
+            <div class="links">
+              <a
+                href="https://aetherion-gauntlet.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Jugar · AETHERION"
+                data-en-label="Play · AETHERION"
+                data-en="Play"
+                >Jugar <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/AlvaroChp/rpg-battle-gauntlet"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Código en GitHub · AETHERION"
+                data-en-label="Code on GitHub · AETHERION"
+                data-en="Code on GitHub"
+                >Código en GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <img
+              class="project-preview"
+              src="assets/aetherion-preview.webp"
+              width="1280"
+              height="832"
+              loading="lazy"
+              alt="Azrath se enfrenta a tres héroes en el primer asedio de Devorador de Reyes."
+              data-en-alt="Azrath faces three heroes in the first siege of Devorador de Reyes."
+            />
+          </article>
+          <article id="atlas">
+            <div class="title">
+              <img src="assets/atlas.svg" alt="" width="50" height="50" />
+              <div>
+                <p class="label" data-en="Procedural generation">
+                  Generación procedural
+                </p>
+                <h4>Atlas de Uralia</h4>
+              </div>
+            </div>
+            <p
+              data-en="Generate seeded dungeons, caves and hybrid maps, then find a route that collects the keys needed to reach the exit."
+            >
+              Genera mazmorras, cuevas y mapas híbridos a partir de una semilla
+              y encuentra la ruta que recoge las llaves para llegar a la salida.
+            </p>
+            <ul>
+              <li>JavaScript</li>
+              <li>Canvas</li>
+              <li>BSP</li>
+              <li data-en="Cellular automata">Autómatas celulares</li>
+              <li>BFS</li>
+            </ul>
+            <details>
+              <summary data-en="Technical details">Detalles técnicos</summary>
+              <p
+                data-en="Binary space partitioning (BSP) generates rooms and cellular automata create caverns. Breadth-first search (BFS) finds routes that account for doors and keys. JavaScript renders the maps with Canvas."
+              >
+                El particionado binario del espacio (BSP) genera salas y los
+                autómatas celulares crean cavernas. La búsqueda en anchura (BFS)
+                resuelve rutas teniendo en cuenta las puertas y llaves.
+                JavaScript dibuja los mapas mediante Canvas.
+              </p>
+            </details>
+            <div class="links">
+              <a
+                href="https://alvarochp.github.io/mapa-procedural/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Generar un mapa · Atlas de Uralia"
+                data-en-label="Generate a map · Atlas de Uralia"
+                data-en="Generate a map"
+                >Generar un mapa <span aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://github.com/AlvaroChp/mapa-procedural"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Código en GitHub · Atlas de Uralia"
+                data-en-label="Code on GitHub · Atlas de Uralia"
+                data-en="Code on GitHub"
+                >Código en GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <img
+              class="project-preview"
+              loading="lazy"
+              src="assets/uralia.webp"
+              width="1280"
+              height="832"
+              data-en-alt="Hybrid map of the Mines of Uralia, with stone rooms connected to caverns and three numbered doors."
+              alt="Mapa híbrido de las Minas de Uralia con salas de piedra conectadas a cavernas y tres puertas numeradas."
+            />
+          </article>
+        </div>
+        <h3 data-en="Other projects">Otros proyectos</h3>
         <div class="grid">
           <article>
             <div class="title">
               <img src="assets/tasks.svg" alt="" width="50" height="50" />
               <div>
                 <p class="label">Backend</p>
-                <h3>Gestor de proyectos y tareas</h3>
+                <h4 data-en="Project and task manager">
+                  Gestor de proyectos y tareas
+                </h4>
               </div>
             </div>
-            <p>
-              Aplicación para organizar proyectos y sus tareas. El backend
-              gestiona la creación, consulta, edición y eliminación de ambos
-              tipos de registro.
+            <p data-en="An API for organising projects and their tasks.">
+              API para organizar proyectos y sus tareas.
             </p>
             <ul>
               <li>Java</li>
               <li>Spring Boot</li>
               <li>Maven</li>
             </ul>
+            <details>
+              <summary data-en="Technical details">Detalles técnicos</summary>
+              <p
+                data-en="A Spring Boot REST API provides CRUD operations for projects and tasks. DTOs define the API contract. Custom validators check priorities and dates, and a central handler returns HTTP errors using ProblemDetail."
+              >
+                API REST con Spring Boot y operaciones CRUD para proyectos y
+                tareas. Los DTO delimitan el contrato de la API. Las
+                validaciones personalizadas comprueban prioridades y fechas, y
+                un manejador central devuelve errores HTTP mediante
+                ProblemDetail.
+              </p>
+            </details>
             <div class="links">
               <a
                 href="https://github.com/AlvaroChp/proyectoEntornoServidor"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Código en GitHub · Gestor de proyectos y tareas"
+                data-en-label="Code on GitHub · Project and task manager"
+                data-en="Code on GitHub"
                 >Código en GitHub <span aria-hidden="true">↗</span></a
               >
             </div>
@@ -78,10 +323,12 @@
               <img src="assets/retro.svg" alt="" width="50" height="50" />
               <div>
                 <p class="label">Frontend</p>
-                <h3>Retro-Haven</h3>
+                <h4>Retro-Haven</h4>
               </div>
             </div>
-            <p>
+            <p
+              data-en="A guide to retro consoles that explores video game history through its manufacturers and platforms."
+            >
               Guía de consolas retro para explorar la historia de los
               videojuegos a través de sus fabricantes y plataformas.
             </p>
@@ -90,143 +337,43 @@
               <li>CSS</li>
               <li>JavaScript</li>
             </ul>
+            <details>
+              <summary data-en="Technical details">Detalles técnicos</summary>
+              <p
+                data-en="A responsive site built with HTML, CSS and JavaScript. Consoles are organised by manufacturer and model."
+              >
+                Sitio responsive con HTML, CSS y JavaScript. El contenido
+                organiza las consolas por fabricante y modelo.
+              </p>
+            </details>
             <div class="links">
               <a
                 href="https://alvarochp.github.io/retro-haven/index.html"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Ver web · Retro-Haven"
+                data-en-label="Visit site · Retro-Haven"
+                data-en="Visit site"
                 >Ver web <span aria-hidden="true">↗</span></a
               ><a
                 href="https://github.com/AlvaroChp/retro-haven"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Código en GitHub · Retro-Haven"
+                data-en-label="Code on GitHub · Retro-Haven"
+                data-en="Code on GitHub"
                 >Código en GitHub <span aria-hidden="true">↗</span></a
               >
             </div>
-          </article>
-          <article>
-            <div class="title">
-              <img src="assets/realblack.svg" alt="" width="50" height="50" />
-              <div>
-                <p class="label">Full stack</p>
-                <h3>RealBlack Tattoo</h3>
-              </div>
-            </div>
-            <p>
-              Los clientes exploran tatuajes por artista y solicitan cita. El
-              estudio gestiona la agenda y los permisos del equipo, y el
-              servidor envía los correos de recepción.
-            </p>
-            <ul>
-              <li>Angular</li>
-              <li>Spring Boot</li>
-              <li>PostgreSQL</li>
-              <li>JWT</li>
-              <li>Brevo</li>
-            </ul>
-            <div class="links">
-              <a
-                href="https://realblack-tattoo.onrender.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver web · RealBlack Tattoo"
-                >Ver web <span aria-hidden="true">↗</span></a
-              ><a
-                href="https://github.com/AlvaroChp/realblack"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Código en GitHub · RealBlack Tattoo"
-                >Código en GitHub <span aria-hidden="true">↗</span></a
-              >
-            </div>
-          </article>
-          <article>
-            <div class="title">
-              <img src="assets/aetherion.svg" alt="" width="50" height="50" />
-              <div>
-                <p class="label">Juego web</p>
-                <h3>AETHERION</h3>
-              </div>
-            </div>
-            <p>
-              En Las cenizas de Uralia puedes dirigir a tres héroes o jugar como
-              el dragón Azrath. El servidor calcula cada turno y controla a los
-              rivales mediante reglas y probabilidades.
-            </p>
-            <ul>
-              <li>Java 21</li>
-              <li>Spring Boot</li>
-              <li>JavaScript</li>
-              <li>JUnit</li>
-            </ul>
-            <div class="links">
-              <a
-                href="https://aetherion-gauntlet.onrender.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Jugar · AETHERION"
-                >Jugar <span aria-hidden="true">↗</span></a
-              ><a
-                href="https://github.com/AlvaroChp/rpg-battle-gauntlet"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Código en GitHub · AETHERION"
-                >Código en GitHub <span aria-hidden="true">↗</span></a
-              >
-            </div>
-          </article>
-          <article id="atlas">
-            <div class="title">
-              <img src="assets/atlas.svg" alt="" width="50" height="50" />
-              <div>
-                <p class="label">Generación procedural</p>
-                <h3>Atlas de Uralia</h3>
-              </div>
-            </div>
-            <p>
-              Genera mazmorras, cuevas y mapas híbridos a partir de una semilla.
-              Elige cuántas puertas cerrar y descubre la ruta más corta que
-              recoge las llaves necesarias para llegar a la salida.
-            </p>
-            <ul>
-              <li>JavaScript</li>
-              <li>Canvas</li>
-              <li>BSP</li>
-              <li>Autómatas celulares</li>
-              <li>BFS</li>
-            </ul>
-            <div class="links">
-              <a
-                href="https://alvarochp.github.io/mapa-procedural/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Generar un mapa · Atlas de Uralia"
-                >Generar un mapa <span aria-hidden="true">↗</span></a
-              >
-              <a
-                href="https://github.com/AlvaroChp/mapa-procedural"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Código en GitHub · Atlas de Uralia"
-                >Código en GitHub <span aria-hidden="true">↗</span></a
-              >
-            </div>
-            <img
-              class="map-preview"
-              src="assets/uralia.webp"
-              width="1280"
-              height="832"
-              alt="Mapa híbrido de las Minas de Uralia con salas de piedra conectadas a cavernas y tres puertas numeradas."
-            />
           </article>
         </div>
       </section>
       <section id="sobre-mi">
-        <h2>Sobre mí</h2>
+        <h2 data-en="About me">Sobre mí</h2>
         <div class="bio">
-          <p>
+          <p
+            data-en="Studying Web Application Development has given me experience across the application stack. I enjoy designing the rules behind each interaction and checking that they hold up even when something goes wrong."
+          >
             Mi formación en Desarrollo de Aplicaciones Web me ha llevado a
             trabajar en todas las partes de una aplicación. Me gusta diseñar las
             reglas que hay detrás de cada interacción y comprobar que funcionan
@@ -235,20 +382,26 @@
         </div>
         <dl>
           <dt>Backend</dt>
-          <dd>Java, Spring Boot, APIs REST y PostgreSQL</dd>
+          <dd data-en="Java, Spring Boot, REST APIs and PostgreSQL">
+            Java, Spring Boot, APIs REST y PostgreSQL
+          </dd>
           <dt>Frontend</dt>
-          <dd>Angular, TypeScript, JavaScript, HTML y CSS</dd>
-          <dt>Pruebas y despliegue</dt>
-          <dd>JUnit, Git, GitHub Actions, Docker y Render</dd>
+          <dd data-en="Angular, TypeScript, JavaScript, HTML and CSS">
+            Angular, TypeScript, JavaScript, HTML y CSS
+          </dd>
+          <dt data-en="Testing and deployment">Pruebas y despliegue</dt>
+          <dd data-en="JUnit, Git, GitHub Actions, Docker and Render">
+            JUnit, Git, GitHub Actions, Docker y Render
+          </dd>
         </dl>
       </section>
     </main>
     <footer id="contacto">
       <div>
-        <h2>Contacto</h2>
+        <h2 data-en="Contact">Contacto</h2>
         <a href="mailto:alvarochp@gmail.com">alvarochp@gmail.com ↗</a
         ><a href="https://github.com/AlvaroChp">GitHub ↗</a
-        ><a href="#inicio">Volver arriba ↑</a>
+        ><a href="#inicio" data-en="Back to top ↑">Volver arriba ↑</a>
       </div>
     </footer>
   </body>

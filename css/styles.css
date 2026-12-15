@@ -25,12 +25,13 @@ a:hover {
   text-underline-offset: 5px;
 }
 :focus-visible {
-  outline: 3px solid #ec8633;
+  outline: 3px solid #a34a08;
   outline-offset: 4px;
 }
 h1,
 h2,
 h3,
+h4,
 p,
 dl,
 dd,
@@ -80,7 +81,7 @@ nav {
   content: "";
   position: absolute;
   inset: 0 0 0 auto;
-  width: 58%;
+  width: 51%;
   background: url(../assets/ciudad.svg) no-repeat center right/contain;
   z-index: -1;
   mask-image: linear-gradient(transparent, #000 20%, #000 85%, transparent);
@@ -100,7 +101,8 @@ dt {
 }
 h1,
 h2,
-h3 {
+h3,
+h4 {
   letter-spacing: -0.04em;
   line-height: 1.12;
 }
@@ -112,7 +114,7 @@ h1 {
 .summary {
   font-size: 18px;
   color: #d1dded;
-  max-width: min(49%, 510px);
+  max-width: min(48%, 510px);
   text-wrap: pretty;
 }
 .actions {
@@ -165,7 +167,7 @@ article {
 .title {
   gap: 16px;
 }
-h3 {
+h4 {
   font-size: 24px;
   margin-top: 3px;
 }
@@ -286,7 +288,7 @@ footer a:first-of-type {
   h2 {
     font-size: 30px;
   }
-  h3 {
+  h4 {
     font-size: 21px;
   }
   .title img {
@@ -294,21 +296,94 @@ footer a:first-of-type {
     height: 42px;
   }
 }
-.map-preview {
+
+#proyectos > h3 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+.featured {
+  display: grid;
+  gap: 22px;
+  margin-bottom: 32px;
+}
+.project-preview {
   width: 100%;
   height: auto;
   border-radius: 10px;
 }
 @media (min-width: 851px) {
-  #atlas {
-    grid-column: 1/-1;
+  .featured article:has(.project-preview) {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 44px;
     align-items: center;
   }
-  .map-preview {
+  .project-preview {
     grid-column: 2;
-    grid-row: 1/5;
+    grid-row: 1 / span 5;
   }
+}
+details {
+  color: #40516b;
+}
+summary {
+  color: var(--blue);
+  cursor: pointer;
+  font-weight: 600;
+}
+details p {
+  margin-top: 8px;
+}
+.language {
+  color: var(--mint);
+  background: transparent;
+  border: 1px solid #72839c;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+nav div,
+.actions {
+  flex-wrap: wrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  a,
+  button,
+  summary {
+    transition:
+      background-color 180ms ease,
+      color 180ms ease,
+      text-decoration-color 180ms ease;
+  }
+  a:not(:hover) {
+    text-decoration: underline transparent;
+  }
+  article {
+    transition:
+      transform 180ms ease,
+      box-shadow 180ms ease;
+  }
+  details[open] p {
+    animation: reveal 180ms ease-out;
+  }
+  @media (hover: hover) {
+    article:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px #101c3310;
+    }
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+  }
+}
+header :focus-visible,
+footer :focus-visible {
+  outline-color: #ec8633;
 }
